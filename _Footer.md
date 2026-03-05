@@ -1,0 +1,1 @@
+&copy; Ellen's Creative Journey 2026
